@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxury Bags Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Luxury Bags</h1>
+  
+  <input type="text" id="search" placeholder="Search bags...">
+
+  <select id="categoryFilter">
+    <option value="all">All</option>
+    <option value="handbag">Handbag</option>
+    <option value="travel">Travel</option>
+    <option value="backpack">Backpack</option>
+  </select>
+
+  <button onclick="toggleTheme()">🌙</button>
+  <button onclick="openCart()">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<section id="products"></section>
+
+<!-- CART -->
+<div id="cartBox" class="cart">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total: $<span id="totalPrice">0</span></h3>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxury Bags Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Luxury Bags</h1>
+  
+  <input type="text" id="search" placeholder="Search bags...">
+
+  <select id="categoryFilter">
+    <option value="all">All</option>
+    <option value="handbag">Handbag</option>
+    <option value="travel">Travel</option>
+    <option value="backpack">Backpack</option>
+  </select>
+
+  <button onclick="toggleTheme()">🌙</button>
+  <button onclick="openCart()">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<section id="products"></section>
+
+<!-- CART -->
+<div id="cartBox" class="cart">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total: $<span id="totalPrice">0</span></h3>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
